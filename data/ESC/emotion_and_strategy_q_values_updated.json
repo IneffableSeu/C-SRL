@@ -1,0 +1,68 @@
+{
+    "strategies": [
+        {
+            "strategy": "Reflective Statements",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Clarification",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Emotional Validation",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Empathetic Statements",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Affirmation",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Offer Hope",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Avoid Judgment and Criticism",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Suggest Options",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Collaborative Planning",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Provide Different Perspectives",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Reframe Negative Thoughts",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Share Information",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Normalize Experiences",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Promote Self-Care Practices",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Stress Management",
+            "weight": 0.0
+        },
+        {
+            "strategy": "Others",
+            "weight": 0.0
+        }
+    ]
+}
